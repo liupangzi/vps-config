@@ -8,3 +8,5 @@
         ps = push
         pl = pull --rebase
         br = branch
+[safe]
+	directory = /var/www/liuchao.me/freshrss
